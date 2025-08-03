@@ -1,0 +1,85 @@
+<!-- Αρχική σελίδα demo e-shop με Elementor layout (μοντέρνο στυλ με φίλτρα) -->
+
+<!-- Header με λογότυπο και μενού -->
+<header class="w-full p-4 flex justify-between items-center shadow-md bg-black text-white">
+  <div class="text-2xl font-bold text-orange-500">2troxo.gr</div>
+  <nav class="space-x-4">
+    <a href="#" class="hover:underline">Αρχική</a>
+    <a href="#" class="hover:underline">Προϊόντα</a>
+    <a href="#" class="hover:underline">Κατηγορίες</a>
+    <a href="#" class="hover:underline">Επικοινωνία</a>
+  </nav>
+</header>
+
+<!-- Hero banner -->
+<section class="w-full h-96 bg-cover bg-center flex items-center justify-center text-white text-center" style="background-image: url('https://example.com/moto-banner.jpg')">
+  <div class="bg-black bg-opacity-70 p-8 rounded-xl">
+    <h1 class="text-4xl font-bold mb-4 text-orange-500">🏍️ Αναβάθμισε τη μοτοσυκλέτα σου</h1>
+    <p class="text-lg">Με κορυφαίες εξατμίσεις DOMINATOR, HP CORSE, MIVV και άλλες!</p>
+  </div>
+</section>
+
+<!-- Φίλτρα αναζήτησης με βάση τη μοτοσυκλέτα -->
+<section class="p-6 bg-gray-900 text-white text-center">
+  <h2 class="text-2xl font-semibold mb-4">🔎 Βρες την εξάτμιση για τη μοτοσυκλέτα σου</h2>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto">
+    <select class="p-3 rounded bg-black border border-gray-700 text-white">
+      <option selected disabled>Μάρκα</option>
+      <option>Yamaha</option>
+      <option>Honda</option>
+      <option>KTM</option>
+    </select>
+    <select class="p-3 rounded bg-black border border-gray-700 text-white">
+      <option selected disabled>Μοντέλο</option>
+      <option>XT 1200Z</option>
+      <option>FJR 1300</option>
+      <option>MT-07</option>
+    </select>
+    <select class="p-3 rounded bg-black border border-gray-700 text-white">
+      <option selected disabled>Χρονολογία</option>
+      <option>2024</option>
+      <option>2023</option>
+      <option>2022</option>
+    </select>
+  </div>
+  <button class="mt-4 px-6 py-2 bg-orange-500 hover:bg-orange-600 text-white rounded-full">Αναζήτηση</button>
+</section>
+
+<!-- Προτεινόμενα προϊόντα -->
+<section class="p-8 bg-gray-100">
+  <h2 class="text-2xl font-bold text-center mb-6">🔥 Προτεινόμενα Προϊόντα</h2>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+      <img src="https://example.com/dominator.jpg" alt="DOMINATOR" class="w-full rounded">
+      <h3 class="text-xl font-semibold mt-2">DOMINATOR 🇵🇱</h3>
+      <p>Εξατμίσεις με 5 χρόνια εγγύηση και μοναδικό ήχο!</p>
+    </div>
+    <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+      <img src="https://example.com/hp-corse.jpg" alt="HP CORSE" class="w-full rounded">
+      <h3 class="text-xl font-semibold mt-2">HP CORSE 🇮🇹</h3>
+      <p>Ιταλικός σχεδιασμός και κορυφαία ποιότητα κατασκευής.</p>
+    </div>
+    <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg">
+      <img src="https://example.com/mivv.jpg" alt="MIVV" class="w-full rounded">
+      <h3 class="text-xl font-semibold mt-2">MIVV 🇮🇹</h3>
+      <p>Απόδοση, στυλ και street legal εξατμίσεις.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA section -->
+<section class="bg-black text-white p-10 text-center">
+  <h2 class="text-3xl font-bold mb-4 text-orange-500">🚀 Βρες την εξάτμιση που σου ταιριάζει</h2>
+  <p class="mb-6">Εκατοντάδες μοντέλα διαθέσιμα – γρήγορη αποστολή σε όλη την Ελλάδα!</p>
+  <a href="#" class="bg-orange-500 px-6 py-3 rounded-full text-white hover:bg-orange-600">Δες όλα τα προϊόντα</a>
+</section>
+
+<!-- Chatbot script placeholder -->
+<script>
+  // Εδώ θα μπει το script του chatbot π.χ. Crisp, Tidio, Messenger κ.λπ.
+</script>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-white p-6 text-center">
+  <p>&copy; 2025 2troxo.gr – Όλα τα δικαιώματα διατηρούνται.</p>
+</footer>
